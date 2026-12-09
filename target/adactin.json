@@ -1,0 +1,443 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 5877830400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.launch()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "Validate the login with Invalid credentials",
+        "description": "",
+        "id": "validate-the-login-functionality;validate-the-login-with-invalid-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 869800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.failedTc(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 157998200,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User enters invalid username and password",
+            "match": {
+              "location": "LoginStepDefintion.userEntersInvalidUsernameAndPassword()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 788117700,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "LoginStepDefintion.user_clicks_on_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 39102900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Users should see the error message",
+            "match": {
+              "location": "LoginStepDefintion.users_should_see_the_error_message()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 4605125300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.launch()"
+            }
+          }
+        ],
+        "line": 12,
+        "name": "Validate the login with valid credentials",
+        "description": "",
+        "id": "validate-the-login-functionality;validate-the-login-with-valid-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 41500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.failedTc(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 162960900,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User enters  valid username and password",
+            "match": {
+              "location": "LoginStepDefintion.userEntersValidUsernameAndPassword(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "username",
+                  "password"
+                ]
+              },
+              {
+                "cells": [
+                  "lenin",
+                  "123324"
+                ]
+              },
+              {
+                "cells": [
+                  "jamal",
+                  "424234"
+                ]
+              },
+              {
+                "cells": [
+                  "kalith",
+                  "34535"
+                ]
+              },
+              {
+                "cells": [
+                  "jegan",
+                  "344"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 739178800,
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "LoginStepDefintion.user_clicks_on_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 10535100,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "Users should redirect to the page",
+            "match": {
+              "location": "LoginStepDefintion.usersShouldRedirectToThePage()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke"
+          },
+          {
+            "name": "@Regression"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 4925922300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.launch()"
+            }
+          }
+        ],
+        "line": 31,
+        "name": "Validate the login with dynamic credentials",
+        "description": "",
+        "id": "validate-the-login-functionality;validate-the-login-with-dynamic-credentials;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 46300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.failedTc(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 168041300,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User enters invalid \"lenin\" and \"2334\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"lenin\"",
+                  "offset": 20
+                },
+                {
+                  "val": "\"2334\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginStepDefintion.userEntersInvalidAnd(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 755986300,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "LoginStepDefintion.user_clicks_on_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 57309200,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "Users should see the error message",
+            "match": {
+              "location": "LoginStepDefintion.users_should_see_the_error_message()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Sanity"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 5033686800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.launch()"
+            }
+          }
+        ],
+        "line": 32,
+        "name": "Validate the login with dynamic credentials",
+        "description": "",
+        "id": "validate-the-login-functionality;validate-the-login-with-dynamic-credentials;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 45700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.failedTc(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 223163300,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User enters invalid \"arief\" and \"234234\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"arief\"",
+                  "offset": 20
+                },
+                {
+                  "val": "\"234234\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginStepDefintion.userEntersInvalidAnd(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 755665600,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "LoginStepDefintion.user_clicks_on_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 79763400,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "Users should see the error message",
+            "match": {
+              "location": "LoginStepDefintion.users_should_see_the_error_message()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Sanity"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 5204209300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.launch()"
+            }
+          }
+        ],
+        "line": 33,
+        "name": "Validate the login with dynamic credentials",
+        "description": "",
+        "id": "validate-the-login-functionality;validate-the-login-with-dynamic-credentials;;4",
+        "after": [
+          {
+            "result": {
+              "duration": 41800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hook.failedTc(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 197610100,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User enters invalid \"jamal\" and \"567567\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"jamal\"",
+                  "offset": 20
+                },
+                {
+                  "val": "\"567567\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginStepDefintion.userEntersInvalidAnd(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 780560900,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "LoginStepDefintion.user_clicks_on_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 74418400,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "Users should see the error message",
+            "match": {
+              "location": "LoginStepDefintion.users_should_see_the_error_message()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Sanity"
+          }
+        ]
+      }
+    ],
+    "name": "Validate the Login Functionality",
+    "description": "",
+    "id": "validate-the-login-functionality",
+    "keyword": "Feature",
+    "uri": "src/test/resources/Feature/login.feature",
+    "tags": []
+  }
+]
